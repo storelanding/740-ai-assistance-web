@@ -1,0 +1,49 @@
+{
+  "appName": "AI Assistance",
+  "tagline": "",
+  "description": "",
+  "features": [
+    "Personalize appearance, voice and personality",
+    "Choose your AI companion",
+    "Smart, human-like conversations",
+    "Talk about anything (movies, food & cooking, study)",
+    "Anytime, anywhere",
+    "Your chats are protected"
+  ],
+  "languages": ["en"],
+  "companyName": "MINDWAVEAI",
+  "companyAddress": "",
+  "contactEmail": "jobertsonrule56425@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Analytics",
+    "Google Analytics",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "images": [
+    { "file": "assets/img/app-icon.webp", "source": "pm-upload", "original": "app-icon.webp", "use": "favicon, header, CTA, Open Graph" },
+    { "file": "assets/img/screen-customize.webp", "source": "pm-upload", "original": "screenshot-01.webp", "feature": "Personalize appearance, voice and personality (hero)" },
+    { "file": "assets/img/screen-topics.webp", "source": "pm-upload", "original": "screenshot-02.webp", "feature": "Talk about anything" },
+    { "file": "assets/img/screen-companions.webp", "source": "pm-upload", "original": "screenshot-03.webp", "feature": "Choose your AI companion" },
+    { "file": "assets/img/screen-chat.webp", "source": "pm-upload", "original": "screenshot-04.webp", "feature": "Smart, human-like conversations (hero, second phone)" },
+    { "file": "assets/img/screen-anytime.webp", "source": "pm-upload", "original": "screenshot-05.webp", "feature": "Anytime, anywhere" },
+    { "file": "assets/img/screen-protected.webp", "source": "pm-upload", "original": "screenshot-06.webp", "feature": "Your chats are protected" }
+  ]
+}

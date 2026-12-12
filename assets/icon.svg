@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI Assistance">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe8a4"/>
+      <stop offset="1" stop-color="#b5f04a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a0d09"/>
+  <path d="M18 44V31a14 14 0 0 1 28 0v4" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 44l-3 6 9-3h10" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="27" cy="31" rx="2.4" ry="3.4" fill="url(#g)"/>
+  <path d="M39 28l-3 3 3 3" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
